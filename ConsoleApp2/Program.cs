@@ -17,6 +17,7 @@ while (string.IsNullOrEmpty(name));
 
 do
 {
+    Console.clear();
     Console.Write("vad din e.postaddress");
     email = Console.ReadLine()!;
     if (string.IsNullOrEmpty(email))
